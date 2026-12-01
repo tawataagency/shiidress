@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F8F7FA"/>
+  <ellipse cx="200" cy="260" rx="82" ry="11" fill="#E6E2F0" opacity="0.65"/>
+  <!-- Soft Everyday Knit Top / Cotton Tee -->
+  <path d="M150 56 Q200 72 250 56 L296 98 L272 132 L250 114 L250 242 H150 V114 L128 132 L104 98 Z" fill="#8EAEC7" stroke="#6B8FA9" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Ribbed Neckline -->
+  <path d="M154 57 Q200 84 246 57" stroke="#587A94" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Subtle Stitch Details -->
+  <line x1="150" y1="226" x2="250" y2="226" stroke="#6B8FA9" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="108" y1="104" x2="128" y2="128" stroke="#6B8FA9" stroke-width="1.5"/>
+  <line x1="292" y1="104" x2="272" y2="128" stroke="#6B8FA9" stroke-width="1.5"/>
+</svg>

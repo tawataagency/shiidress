@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F8F7FA"/>
+  <ellipse cx="200" cy="264" rx="86" ry="12" fill="#E6E2F0" opacity="0.65"/>
+  <!-- Minimalist Poplin Oversized Shirt -->
+  <path d="M148 56 L172 44 Q200 54 228 44 L252 56 L296 102 L274 134 L254 114 L254 246 Q200 254 146 246 L146 114 L126 134 L104 102 Z" fill="#FFFFFF" stroke="#CFC8DF" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Collar -->
+  <path d="M172 44 L194 74 L200 62 L206 74 L228 44" fill="#F3F0FA" stroke="#BEB4D6" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Placket & Buttons -->
+  <line x1="200" y1="64" x2="200" y2="246" stroke="#DFDAE9" stroke-width="2"/>
+  <circle cx="200" cy="92" r="2.8" fill="#9474D6"/>
+  <circle cx="200" cy="126" r="2.8" fill="#9474D6"/>
+  <circle cx="200" cy="160" r="2.8" fill="#9474D6"/>
+  <circle cx="200" cy="194" r="2.8" fill="#9474D6"/>
+  <circle cx="200" cy="228" r="2.8" fill="#9474D6"/>
+  <!-- Pocket -->
+  <path d="M214 106 H240 V132 Q227 140 214 132 Z" fill="#FAF8FD" stroke="#CFC8DF" stroke-width="1.8"/>
+  <!-- Sleeve Cuffs -->
+  <path d="M107 105 L129 131" stroke="#CFC8DF" stroke-width="2"/>
+  <path d="M293 105 L271 131" stroke="#CFC8DF" stroke-width="2"/>
+</svg>

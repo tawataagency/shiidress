@@ -1,0 +1,8 @@
+{
+  "name": "شی درس",
+  "description": "پیش‌نمایش فروشگاه اینترنتی شی درس — : فروش آنلاین پوشاک",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

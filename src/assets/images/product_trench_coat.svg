@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F8F7FA"/>
+  <ellipse cx="200" cy="268" rx="88" ry="11" fill="#E6E2F0" opacity="0.65"/>
+  <!-- Tailored Trench Coat -->
+  <path d="M150 48 L174 38 Q200 48 226 38 L250 48 L294 140 L272 152 L254 110 L264 252 L136 252 L146 110 L128 152 L106 140 Z" fill="#E7DFD2" stroke="#BCAE9A" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Lapels -->
+  <path d="M174 38 L194 98 L162 84 Z" fill="#DDD2C1" stroke="#BCAE9A" stroke-width="1.8"/>
+  <path d="M226 38 L206 98 L238 84 Z" fill="#DDD2C1" stroke="#BCAE9A" stroke-width="1.8"/>
+  <!-- Belt -->
+  <rect x="142" y="132" width="116" height="12" rx="3" fill="#C9BA9F" stroke="#A6967C" stroke-width="1.6"/>
+  <rect x="192" y="130" width="16" height="16" rx="2" fill="#8C7B62"/>
+  <path d="M196 144 L182 184" stroke="#C9BA9F" stroke-width="7" stroke-linecap="round"/>
+  <!-- Double Breasted Buttons -->
+  <circle cx="182" cy="108" r="3" fill="#7B6B54"/>
+  <circle cx="218" cy="108" r="3" fill="#7B6B54"/>
+  <circle cx="182" cy="166" r="3" fill="#7B6B54"/>
+  <circle cx="218" cy="166" r="3" fill="#7B6B54"/>
+</svg>
